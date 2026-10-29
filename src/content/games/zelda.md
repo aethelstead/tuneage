@@ -27,6 +27,7 @@ sections:
       - https://www.youtube.com/watch?v=hwBj6l6UyOY&list=PLB-83iBtSN8lv5ArAzGw5nE7CUWfpleMp&index=12
       - https://www.youtube.com/watch?v=cRp-Ui9X1-o&list=PLB-83iBtSN8lv5ArAzGw5nE7CUWfpleMp&index=16
       - https://www.youtube.com/watch?v=JlO6tArfRf0&list=PLB-83iBtSN8lv5ArAzGw5nE7CUWfpleMp&index=31
+      - https://www.youtube.com/watch?v=CMe-RFb9850&list=RDCMe-RFb9850&start_radio=1
   - title: "Majora's Mask"
     links:
       - https://www.youtube.com/watch?v=sSMmTgT892g&list=PL3tPDwvv7zc3mGG_nO1WmK4GokRsywpEQ&index=21
