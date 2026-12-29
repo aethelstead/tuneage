@@ -2,6 +2,7 @@
 import "../styles/global.css";
 
 import { getCollection } from "astro:content";
+import version from "../../version.txt?raw";
 
 interface Props {
   title: string;
@@ -9,6 +10,7 @@ interface Props {
 
 const { title } = Astro.props;
 const zgames = await getCollection("games");
+const appVersion = version.trim();
 ---
 
 <!doctype html>
@@ -17,6 +19,16 @@ const zgames = await getCollection("games");
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>{title} | Tuneage</title>
+    <style>
+      .version-footer {
+        position: fixed;
+        bottom: 0.5rem;
+        right: 1rem;
+        font-size: 0.75rem;
+        color: var(--link);
+        opacity: 0.7;
+      }
+    </style>
   </head>
   <body>
     <header>
@@ -33,6 +45,10 @@ const zgames = await getCollection("games");
     <main>
       <slot />
     </main>
+
+    <footer class="version-footer">
+      {appVersion}
+    </footer>
 
     <script is:inline>
       const themes = [
