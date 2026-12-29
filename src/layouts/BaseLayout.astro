@@ -1,0 +1,52 @@
+---
+import "../styles/global.css";
+
+import { getCollection } from "astro:content";
+
+interface Props {
+  title: string;
+}
+
+const { title } = Astro.props;
+const zgames = await getCollection("games");
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{title} | Tuneage</title>
+  </head>
+  <body>
+    <header>
+      <div class="header-content">
+        {
+          zgames.map((g) => (
+            <nav>
+              <a href={`/tuneage/games/${g.id}`}>{g.data.title}</a>
+            </nav>
+          ))
+        }
+      </div>
+    </header>
+    <main>
+      <slot />
+    </main>
+
+    <script is:inline>
+      const themes = [
+        "theme-solar", // 0 - Sun
+        "theme-charcoal", // 1 - Mon
+        "theme-plum", // 2 - Tue
+        "theme-aqua", // 3 - Wed
+        "theme-forest", // 4 - Thu
+        "theme-ember", // 5 - Fri
+        "theme-slate", // 6 - Sat
+      ];
+      const dow = new Date().getDay();
+      const classname = themes[dow];
+      document.documentElement.classList.add(classname);
+    </script>
+  </body>
+</html>

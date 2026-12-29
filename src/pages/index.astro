@@ -1,46 +1,12 @@
 ---
-import "../styles/global.css";
-
-import { getCollection } from "astro:content";
-const zgames = await getCollection("games");
+import BaseLayout from "../layouts/BaseLayout.astro";
 ---
 
-<head>
-    <title>Index | Tuneage</title>
-</head>
-<body>
-    <header>
-        <div class="header-content">
-            {
-                zgames.map((g) => (
-                    <nav>
-                        <a href={`/tuneage/games/${g.id}`}>{g.data.title}</a>
-                    </nav>
-                ))
-            }
-        </div>
-    </header>
-    <main>
-        <article>
-            <img
-                id="ytThumbImg"
-                style="width:512px; height: 384px; float: right;"
-            />
-        </article>
-    </main>
-
-    <script is:inline>
-        const themes = [
-            "theme-solar", // 0 - Sun
-            "theme-charcoal", // 1 - Mon
-            "theme-plum", // 2 - Tue
-            "theme-aqua", // 3 - Wed
-            "theme-forest", // 4 - Thu
-            "theme-ember", // 5 - Fri
-            "theme-slate", // 6 - Sat
-        ];
-        const dow = new Date().getDay();
-        const classname = themes[dow];
-        document.documentElement.classList.add(classname);
-    </script>
-</body>
+<BaseLayout title="Index">
+  <article>
+    <img
+      id="ytThumbImg"
+      style="width:512px; height: 384px; float: right;"
+    />
+  </article>
+</BaseLayout>
