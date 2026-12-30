@@ -3,11 +3,6 @@ Uses Astro SSG to turn structured markdown *.md files into route-navigable links
 The static site pages can then be hosted on GitHub pages (or anywhere else) \
 This is intended as a personal link page site, mostly featuring links to old video game music.
 
-### TODO
-- Make the image showing the video thumbnail turn into an embedded YT video when the link is clicked, instead of
-  navigating to it from a new browser tab.
-- ~~Vary theme based on day of the week. E.g: Monday-Solar, Tuesday-Charcoal, Wednesday-Lunar etc.~~
-
 ### Project Structure
 
 ```text
@@ -25,5 +20,6 @@ This is intended as a personal link page site, mostly featuring links to old vid
 │   └── pages
 │       └── games/
 │           └── [slug].astro
+│       └── index.astro
 └── package.json
 ```
