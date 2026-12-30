@@ -79,6 +79,7 @@ const sectionsWithData = await Promise.all(
       link.addEventListener("mouseenter", (e: any) => {
         img!.src = e.target.dataset.uri;
       });
+      img.src = document.querySelectorAll(".a-link")[0].dataset.uri;
     });
   </script>
 </BaseLayout>
