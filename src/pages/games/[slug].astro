@@ -43,10 +43,9 @@ const sectionsWithData = await Promise.all(
 ---
 
 <BaseLayout title={game.data.title}>
-  <article>
     <img
       id="ytThumbImg"
-      style="width:512px; height: 384px; float: right;"
+      style="position:fixed; width:80%; height: 90%; float: right;z-index: -1; opacity: 0.1"
     />
     <h1>{game.data.title}</h1>
 
@@ -73,10 +72,9 @@ const sectionsWithData = await Promise.all(
         </section>
       ))
     }
-  </article>
 
   <script>
-    const img = document.getElementById("ytThumbImg") as any;
+    const img = document.getElementById("ytThumbImg") as HTMLDivElement;
     document.querySelectorAll(".a-link").forEach((link) => {
       link.addEventListener("mouseenter", (e: any) => {
         img!.src = e.target.dataset.uri;
