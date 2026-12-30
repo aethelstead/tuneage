@@ -54,9 +54,9 @@ const appVersion = version.trim();
         .main-sidebar {
           overflow-y: scroll;
           padding: 0.4rem;
-          width: 20rem;
-          max-width: 20rem;
-          min-width: 20rem;
+          width: 20%;
+          max-width: 20%;
+          min-width: 20%;
           height: 100%;
           border-right: 1px solid var(--link-visited);
         }
@@ -85,15 +85,13 @@ const appVersion = version.trim();
     
     <main>
       <section class="main-sidebar">
-        <div class="header-content">
         {
           zgames.map((g) => (
-            <nav>
+            <div style="overflow: hidden; white-space: nowrap; text-overflow: ellipsis;">
               <a href={`/tuneage/games/${g.id}`}>{g.data.title}</a>
-            </nav>
+            </div>
           ))
         }
-      </div>
       </section>
 
       <section class="main-content">
