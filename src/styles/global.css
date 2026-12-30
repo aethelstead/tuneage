@@ -14,13 +14,27 @@ body {
 a {
     color: var(--link);
 }
-
 a:visited {
     color: var(--link-visited);
 }
-
 a:hover {
     color: var(--link-hover);
+}
+
+input {
+    background-color: var(--bg);
+    color: var(--link);
+    font-size: large;
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    box-shadow: none;
+    user-select: none;
+    padding-left: 4px;
+    outline: none;
+}
+input:focus {
+    outline: none;
 }
 
 body {}
